@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinControl - Visão Geral</title>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="tailwind-output.css">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="pagina">
+
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+
+            <h1>FinControl</h1>
+
+            <nav aria-label="Menu principal">
+                <a href="#" class="menu-ativo">Dashboard</a>
+                <a href="#">Transações</a>
+                <a href="#">Orçamento</a>
+                <a href="#">Configurações</a>
+            </nav>
+
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="conteudo">
+
+            <!-- CABEÇALHO -->
+            <header class="flex flex-col sm:flex-row
+                           sm:items-start sm:justify-between gap-4">
+
+                <div>
+                    <h2>Visão Geral</h2>
+
+                    <p class="descricao">
+                        Acompanhe seu saldo, entradas,
+                        saídas e gastos recentes.
+                    </p>
+                </div>
+
+                <button type="button"
+                        class="bg-blue-600 text-white
+                               px-4 py-2 rounded-lg
+                               text-sm font-semibold
+                               hover:bg-blue-700
+                               cursor-pointer">
+                    + Nova transação
+                </button>
+
+            </header>
+
+            <!-- CARTÕES FINANCEIROS -->
+            <section aria-label="Resumo financeiro"
+                     class="grid grid-cols-1
+                            md:grid-cols-3 gap-5 mt-6 max-w-3xl">
+
+                <!-- SALDO TOTAL -->
+                <div class="border border-gray-200
+                            rounded-xl p-5 bg-white shadow-sm">
+
+                    <h3 class="text-sm text-gray-500 mb-2">
+                        Saldo Total
+                    </h3>
+
+                    <p class="text-2xl font-bold text-gray-800">
+                        R$ 4.850,00
+                    </p>
+
+                    <span class="block text-xs text-gray-400 mt-3">
+                        Atualizado hoje
+                    </span>
+                </div>
+
+                <!-- ENTRADAS DO MÊS -->
+                <div class="border border-gray-200
+                            rounded-xl p-5 bg-white shadow-sm">
+
+                    <h3 class="text-sm text-gray-500 mb-2">
+                        Entradas do mês
+                    </h3>
+
+                    <p class="text-2xl font-bold text-green-600">
+                        R$ 3.200,00
+                    </p>
+
+                    <span class="block text-xs text-gray-400 mt-3">
+                        Recebimentos recentes
+                    </span>
+                </div>
+
+                <!-- SAÍDAS DO MÊS -->
+                <div class="border border-gray-200
+                            rounded-xl p-5 bg-white shadow-sm">
+
+                    <h3 class="text-sm text-gray-500 mb-2">
+                        Saídas do mês
+                    </h3>
+
+                    <p class="text-2xl font-bold text-red-600">
+                        R$ 1.750,00
+                    </p>
+
+                    <span class="block text-xs text-gray-400 mt-3">
+                        Despesas atualizadas
+                    </span>
+                </div>
+
+            </section>
+
+            <!-- TRANSAÇÕES RECENTES -->
+            <section class="mt-8 max-w-xl">
+
+                <h3 class="titulo-secao">
+                    Transações recentes
+                </h3>
+
+                <div class="border border-gray-200
+                            rounded-xl bg-white
+                            shadow-sm p-4 overflow-x-auto">
+
+                    <table class="w-full text-sm text-left">
+
+                        <thead class="text-gray-500
+                                      border-b border-gray-200">
+                            <tr>
+                                <th scope="col" class="p-3">
+                                    Descrição
+                                </th>
+                                <th scope="col" class="p-3">
+                                    Data
+                                </th>
+                                <th scope="col" class="p-3 text-right">
+                                    Valor
+                                </th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3 font-medium">
+                                    Salário
+                                </td>
+                                <td class="p-3">
+                                    05/10/2026
+                                </td>
+                                <td class="p-3 text-right
+                                           text-green-600 font-semibold">
+                                    + R$ 3.200,00
+                                </td>
+                            </tr>
+
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3 font-medium">
+                                    Supermercado
+                                </td>
+                                <td class="p-3">
+                                    07/10/2026
+                                </td>
+                                <td class="p-3 text-right
+                                           text-red-600 font-semibold">
+                                    - R$ 320,00
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td class="p-3 font-medium">
+                                    Internet
+                                </td>
+                                <td class="p-3">
+                                    08/10/2026
+                                </td>
+                                <td class="p-3 text-right
+                                           text-red-600 font-semibold">
+                                    - R$ 120,00
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+</body>
+
+</html>

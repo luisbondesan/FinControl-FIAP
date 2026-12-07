@@ -1,0 +1,127 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1f2937;
+}
+
+/* ESTRUTURA PRINCIPAL */
+
+.pagina {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* MENU LATERAL */
+
+.menu-lateral {
+    width: 200px;
+    min-height: 100vh;
+    flex-shrink: 0;
+    background-color: #1f2937;
+    padding: 20px 12px;
+}
+
+.menu-lateral h1 {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 0 0 35px 8px;
+}
+
+.menu-lateral nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-lateral a {
+    display: block;
+    color: #d1d5db;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.menu-lateral a:hover {
+    background-color: #374151;
+}
+
+.menu-lateral a.menu-ativo {
+    background-color: #374151;
+    color: #ffffff;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.conteudo h2 {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0 0 14px;
+}
+
+.conteudo .descricao {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* TÍTULO DA TABELA */
+
+.titulo-secao {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* RESPONSIVIDADE PARA CELULAR */
+
+@media (max-width: 767px) {
+
+    .pagina {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        min-height: auto;
+        padding: 16px;
+    }
+
+    .menu-lateral h1 {
+        margin: 0 0 16px;
+    }
+
+    .menu-lateral nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .menu-lateral a {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .conteudo {
+        padding: 20px;
+    }
+
+    .conteudo h2 {
+        font-size: 24px;
+    }
+}
